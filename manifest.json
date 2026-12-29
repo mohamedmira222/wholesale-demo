@@ -1,0 +1,12 @@
+{
+  "name": "رافدلي · Rafdly",
+  "short_name": "رافدلي",
+  "description": "نظام بيع الجملة: أكواد عملاء، أوردرات، مخزون وتقارير.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f3f4",
+  "theme_color": "#660033"
+}
